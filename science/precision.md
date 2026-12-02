@@ -21,10 +21,10 @@ Fix $`R=1`$, two orbitals per cell, and the two-band symbols
 ```math
 H_\pm(k)=\sin k_x\,\sigma_x+\sin k_y\,\sigma_y+
 (2\pm\delta+\cos k_x+\cos k_y)\,\sigma_z,
-\qquad 0<\delta\leq 1/4.
+\qquad 0\lt \delta\leq 1/4.
 ```
 
-The coefficient norm sum is at most seven. The half-gap is exactly $`\delta`$. Indeed, for $`m_0=2\pm\delta`$, the squared positive energy is separately increasing in each cosine since $`m_0>1`$. Its minimum occurs at $`k=(\pi,\pi)`$. The two ground states have different Chern numbers. Their minimum required number of independent preparations at error at most $`\alpha\leq 1/4`$ obeys
+The coefficient norm sum is at most seven. The half-gap is exactly $`\delta`$. Indeed, for $`m_0=2\pm\delta`$, the squared positive energy is separately increasing in each cosine since $`m_0\gt 1`$. Its minimum occurs at $`k=(\pi,\pi)`$. The two ground states have different Chern numbers. Their minimum required number of independent preparations at error at most $`\alpha\leq 1/4`$ obeys
 
 ```math
 n\geq c\,\delta^{-2}\log(1/\alpha).
@@ -48,7 +48,7 @@ E^2=6+4(\cos k_x+\cos k_y)+2\cos k_x\cos k_y.
 
 Equality on the torus implies the Laurent-polynomial identity after clearing denominators, by uniqueness of finite Fourier coefficients. Over the field $`\mathbb C(w)`$, the displayed expression has a simple pole at $`z=0`$. The pole order of a rational square must be even. Thus every restricted covariance eigenvalue lies strictly between zero and one. Diagonalizing this restricted covariance gives a product spectrum for the gauge-invariant Gaussian density operator, so the limiting block state is full rank.
 
-**Single-copy information.** By continuity the two full block density operators are bounded below by a fixed positive multiple of the identity for sufficiently small $`\delta`$. Along their line segment, the Hessian of $`\operatorname{tr}(\rho\log\rho)`$ in direction $`A`$ is bounded above by a constant times $`\lVert A\rVert_2^2`$. This follows from the integral derivative of the logarithm and the common lower bound on the eigenvalues. Integrating the Hessian gives block quantum relative entropy $`O(\delta^2)`$.
+**Single-copy information.** By continuity the two full block density operators are bounded below by a fixed positive multiple of the identity for sufficiently small $`\delta`$. Along their line segment, the Hessian of $`\mathrm{tr}(\rho\log\rho)`$ in direction $`A`$ is bounded above by a constant times $`\lVert A\rVert_2^2`$. This follows from the integral derivative of the logarithm and the common lower bound on the eigenvalues. Integrating the Hessian gives block quantum relative entropy $`O(\delta^2)`$.
 
 By translation invariance, every allowed region is a restriction of the same full block. Data processing bounds the relative entropy of any conditional single-shot outcome by $`O(\delta^2)`$. The classical chain rule then bounds the whole adaptive transcript by $`O(n\delta^2)`$. Distinguishing the two classes with error at most $`\alpha`$ implies transcript relative entropy at least $`d_{\mathrm{bin}}(1-\alpha\,\|\,\alpha)`$, which is of order $`\log(1/\alpha)`$ in the stated confidence regime.
 

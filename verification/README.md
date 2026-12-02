@@ -25,7 +25,7 @@ The factor in parentheses is one at $`r=0`$. It is the Fourier transform of a pe
 `certify_winding` checks that candidate independently. It treats the binary64 coordinates and moment values as exact rationals. It checks disk and slope constraints by squared lengths and bounds the Fourier residual with rational Taylor remainders and rational bounds for $`\pi`$. Finally, it computes the polygon winding by exact signed ray crossings. If $`\eta`$ bounds the complex error in each supplied moment and $`\rho`$ bounds the fitted residual, the sufficient condition is
 
 ```math
-J(\eta+\rho)<\frac{\Delta}{32\pi K}.
+J(\eta+\rho)\lt \frac{\Delta}{32\pi K}.
 ```
 
 The total threshold comes from the [scalar energy inequality](../science/finite-ring.md#infinite-line). A certificate is conditional on the Hamiltonian and input-error promises. A failed certificate indicates that this candidate did not meet the sufficient condition. Increasing mesh resolution or the number of polygon sides may help when the input error allows it.

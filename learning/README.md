@@ -39,7 +39,7 @@ promises, bounds and proofs.
 | A filled band or family of filled eigenvectors | $`P(k)=\mathbf 1_{(-\infty,0)}(H(k))`$ | The gauge-independent projector below the common Fermi level. |
 | QWZ staggered onsite parameter $`u`$ | $`m_0`$ in the two-band witness | The scalar mass. The symbol $`u(k)`$ above is reserved for the chiral phase. |
 | A gapped dispersion | $`\Delta`$ and $`J`$ | A lower bound on the distance of the spectrum from zero and an upper bound on the sum of hopping coefficient norms. |
-| Berry curvature on the Brillouin torus | First Chern number of $`\operatorname{Ran}P(k)`$ | The same integer obtained from the occupied subspaces, including when there is no single continuous choice of eigenvector. |
+| Berry curvature on the Brillouin torus | First Chern number of $`\mathrm{Ran}P(k)`$ | The same integer obtained from the occupied subspaces, including when there is no single continuous choice of eigenvector. |
 | Lattice Fourier harmonics | $`P_r=\int e^{-ik\cdot r}P(k)\,d\mu(k)`$ | The equal-time covariance blocks at cell displacement $`r`$. The Brillouin measure $`\mu`$ is normalized. |
 
 ## An exact example to work through
@@ -79,7 +79,7 @@ For the true occupied projector $`P(k)`$, the band gap gives the pointwise
 energy penalty
 
 ```math
-\operatorname{Tr}[H(k)(V(k)-P(k))]
+\mathrm{Tr}[H(k)(V(k)-P(k))]
 \;\ge\;
 \Delta\|V(k)-P(k)\|_\mathrm{F}^2.
 ```
