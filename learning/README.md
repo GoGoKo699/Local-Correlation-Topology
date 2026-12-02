@@ -18,11 +18,11 @@ matrix diagonalization and Fourier series are enough to start. Visit the
 
 | Project use | Read in the preprint | Carry forward |
 | --- | --- | --- |
-| Cells, Bloch matrices and gaps | `1.2, pp. 3–6, especially Eqs. (1.14)–(1.18) | Fourier transformation converts a hopping displacement into a Bloch harmonic. |
-| Chiral symmetry and winding | ``1.4.1–1.4.3, pp. 9–14, especially Eqs. (1.37)–(1.40) | An off-diagonal matrix element defines a loop whose winding survives a deformation that avoids zero. |
-| Berry curvature and the Chern number | ``2.1.4 and 2.2.3–2.2.4, pp. 24–25 and 27–30 | Gauge-independent Berry flux on the torus yields an integer. The discrete formula gives geometric intuition for numerical readout. |
-| Occupied subspaces in two-band examples | ``2.5.1–2.5.3, pp. 35–39 | The two-band Hamiltonian maps the Brillouin zone to Bloch directions, and individual eigenvectors may require multiple gauges. |
-| The two-dimensional witness | `6.1, beginning on p. 80, especially Eq. (6.1) and the phase diagram | The Qi–Wu–Zhang model supplies a concrete nonzero Chern band that we reflect and dilate to test spatial readout. |
+| Cells, Bloch matrices and gaps | Section 1.2, pp. 3–6, especially Eqs. (1.14)–(1.18) | Fourier transformation converts a hopping displacement into a Bloch harmonic. |
+| Chiral symmetry and winding | Sections 1.4.1–1.4.3, pp. 9–14, especially Eqs. (1.37)–(1.40) | An off-diagonal matrix element defines a loop whose winding survives a deformation that avoids zero. |
+| Berry curvature and the Chern number | Sections 2.1.4 and 2.2.3–2.2.4, pp. 24–25 and 27–30 | Gauge-independent Berry flux on the torus yields an integer. The discrete formula gives geometric intuition for numerical readout. |
+| Occupied subspaces in two-band examples | Sections 2.5.1–2.5.3, pp. 35–39 | The two-band Hamiltonian maps the Brillouin zone to Bloch directions, and individual eigenvectors may require multiple gauges. |
+| The two-dimensional witness | Section 6.1, beginning on p. 80, especially Eq. (6.1) and the phase diagram | The Qi–Wu–Zhang model supplies a concrete nonzero Chern band that we reflect and dilate to test spatial readout. |
 
 The book starts with a specified Bloch Hamiltonian. This project's input is
 the state it prepares. The bridge below supplies the path from measured
