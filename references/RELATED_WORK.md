@@ -1,0 +1,19 @@
+# Related work
+
+## Ground-state correlations and band topology
+
+- **Ringel and Kraus (2011).** Their real-space procedure extracts indices from portions of the ground-state correlation matrix and covers disorder. The patch in that procedure is chosen using the correlation length. The present translation-invariant problem adds the finite-range parent promise. The energy witness makes its hopping range sufficient, and the indistinguishable marginals establish a matching spatial converse. [Determining topological order from a local ground state correlation function](https://doi.org/10.1103/PhysRevB.83.245115)
+- **Bianco and Resta (2011).** The local Chern marker expresses band topology in real space through the occupied projector. Here the measurement question is which matrix elements of that projector suffice when the parent coefficients are unknown. [Mapping topological order in coordinate space](https://doi.org/10.1103/PhysRevB.84.241106)
+- **Qi, Wu and Zhang (2006).** The two-band lattice Hamiltonian supplies the Chern transition and the reference model for the spatial and precision lower bounds. Dilation hides off-site terms below the hopping range, and reflection changes the sign of the invariant. [Topological quantization of the spin Hall effect in two-dimensional paramagnetic semiconductors](https://doi.org/10.1103/PhysRevB.74.085308)
+- **Fukui, Hatsugai and Suzuki (2005).** Their gauge-invariant discretization is one standard way to compute a Chern number from access to occupied projectors on a mesh. The decoder here first constructs those projectors from short-range moments and uses an explicit curvature rounding bound. [Chern Numbers in Discretized Brillouin Zone](https://doi.org/10.1143/JPSJ.74.1674)
+
+## Chiral models and Hamiltonian inference
+
+- **Hannukainen and Cooper (2025).** Their static diagnostics cover inversion-symmetric SSH models with nearest and next-nearest hopping, and their chiral marker uses a flattened covariance. The scalar result here addresses arbitrary complex Laurent symbols and quantifies when their winding is identifiable in a finite ring. [Characterizing topology at nonzero temperature](https://arxiv.org/abs/2512.00464)
+- **Jones and Verresen (2023).** The Laurent-polynomial description and ground-state correlation symbols for BDI and AIII wires are established. Their direct problem gives correlation and string-order formulas. Here the inverse problem starts from only the measured short-range phase moments. [Exact correlations in topological quantum chains](https://doi.org/10.3842/SIGMA.2023.098)
+- **Qi and Ranard (2019).** Their local-Hamiltonian learning method uses covariances of local observables and studies when a Hamiltonian can be generically recovered from an eigenstate. This topology certificate works even when more than one finite-range Hamiltonian has the same occupied projector. Exact agreement of short ground-state expectations is a variational fact. The quantitative stability and spatial and finite-ring converses use the band model. [Determining a local Hamiltonian from a single eigenstate](https://doi.org/10.22331/q-2019-07-08-159)
+
+## Measurement and education
+
+- **Fermionic Correlation Readout.** Estimates a specified set of two-point functions subject to Gaussian circuit depth and congestion. It supplies a measurement route where its hardware assumptions fit. The topology result determines the separations and accuracies to request under the band-ground-state promise. [Fermionic-Correlation-Readout](https://github.com/GoGoKo699/Fermionic-Correlation-Readout/tree/bc8851a1ecb2beffd0921671c428421746ec2aa6)
+- **Asbóth, Oroszlány and Pályi (2015).** The [learning bridge](../learning/README.md) follows the SSH winding, Berry curvature and the two-band Chern model from their educational treatment. [A Short Course on Topological Insulators](https://arxiv.org/abs/1509.02295v1)
