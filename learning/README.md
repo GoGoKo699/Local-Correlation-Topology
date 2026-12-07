@@ -100,4 +100,9 @@ The gap sets the required precision, and the hopping range sets the
 spatial reach. A finite ring imposes a further constraint because it
 supplies only the phase values at its physical momenta. The
 [finite-ring argument](../science/finite-ring.md) identifies when those
-values determine the continuum scalar winding.
+values determine the continuum scalar winding. Below four momenta per
+unit of hopping range, the uniform grid hides some Fourier modes of the
+imaginary cross-product. A winding change would need this hidden part to
+reverse sign within one cell. The gap sets the required amplitude, and the
+Fourier range limits how fast the hidden envelope can change. Compare this
+certificate with the [identical finite states at a fixed gap](../science/finite-ring.md#identical-ring-states-at-a-fixed-gap).

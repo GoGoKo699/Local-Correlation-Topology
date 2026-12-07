@@ -3,15 +3,20 @@ import json
 import numpy as np
 
 
-def ring_alias(radius):
-    sample_count = 4 * radius - 1
-    z = np.exp(2j * np.pi * np.arange(sample_count) / sample_count)
-    epsilon = 0.05 / radius
+def ring_alias(radius, dilation=1):
+    sample_count = (4 * radius - 1) * dilation
+    z = np.exp(2j * np.pi * dilation * np.arange(sample_count) / sample_count)
+    epsilon = 1 / (400 * radius)
     base = (1 + z) * (z ** (2 * radius - 1) - 2)
     perturbation = epsilon * (1 - 2 * z ** (2 * radius))
     positive = base + perturbation
     negative = base - perturbation
     error = np.max(abs(positive / abs(positive) - negative / abs(negative)))
+    dense = np.exp(2j * np.pi * np.arange(128 * sample_count) / (128 * sample_count))
+    dense_base = (1 + dense) * (dense ** (2 * radius - 1) - 2)
+    dense_perturbation = epsilon * (1 - 2 * dense ** (2 * radius))
+    assert np.min(abs(dense_base + dense_perturbation)) >= epsilon / 2
+    assert np.min(abs(dense_base - dense_perturbation)) >= epsilon / 2
     counts = []
     for sign in (1, -1):
         polynomial = np.zeros(2 * radius + 1)
@@ -21,9 +26,11 @@ def ring_alias(radius):
         polynomial[2 * radius] += 1
         polynomial[0] += sign * epsilon
         polynomial[2 * radius] -= sign * 2 * epsilon
-        counts.append(int(np.count_nonzero(abs(np.polynomial.polynomial.polyroots(polynomial)) < 1)) - radius)
-    assert error < 1e-12 and sorted(counts) == [-radius, 1 - radius]
-    return [radius, sample_count, float(error), counts]
+        assert np.sum(abs(polynomial)) <= 7
+        inner_roots = np.count_nonzero(abs(np.polynomial.polynomial.polyroots(polynomial)) < 1)
+        counts.append((int(inner_roots) - radius) * dilation)
+    assert error < 1e-12 and counts == [-radius * dilation, (1 - radius) * dilation]
+    return [radius * dilation, sample_count, float(error), counts]
 
 
 def qwz_projectors(radius, orientation, size):

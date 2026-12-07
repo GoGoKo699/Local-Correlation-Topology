@@ -80,29 +80,175 @@ Prescribe an image polynomial as the product of $`4R`$ half-angle sine factors, 
 
 ## A robust separation on the uniform ring
 
-Suppose both parents satisfy the common gap and norm-sum promises in the model and $`N\ge4R`$ is a uniform grid. If the maximum discrepancy between their sampled phase moments is $`\eta`$, their winding numbers must agree when
+Use the common gap and hopping-strength promises in the model and put
+$`g=\Delta/J`$. Here the physical momenta are $`k_j=2\pi j/N`$. A shift of
+the momentum origin only rephases the Fourier coefficients. Let $`\eta`$
+be the maximum discrepancy between the two parents' sampled phase
+moments through $`R`$. For $`2R\lt N\le4R`$, define
 
 ```math
-\eta\lt \eta_*=\frac{(\Delta/J)^4}{2(4R+1)} .
+m = g^2-\frac{\pi(4R-N)}{2N}.
 ```
 
-For a candidate and the true phase, the discrete energy inequality shows
+**Uniform-ring certificate.** If $`m\gt0`$ and $`\eta\lt m^2/(2N)`$, then
+the two windings agree. In particular, exact data suffice at any
+$`2R\lt N\le 4R`$ with
 
 ```math
-\frac1N\sum_j |q(k_j)|\,|u(k_j)-v(k_j)|^2\le2J\eta.
+N \gt \frac{4R}{1+2g^2/\pi}.
 ```
 
-Since $`|q|,|p|\le J`$ and $`|\mathrm{Im}(\bar u v)|\le|u-v|`$, this gives $`N^{-1}\sum_j T(k_j)^2\le2J^4\eta`$. When $`N\ge4R+1`$, uniform sampling integrates the squared norm of a degree-$`2R`$ trigonometric polynomial exactly. Cauchy–Schwarz over the $`4R+1`$ Fourier coefficients gives $`\|T\|_\infty^2\le(4R+1)2J^4\eta`$. Different winding would force $`\bar u v`$ to attain $`i`$, at which point $`|T|\ge\Delta^2`$. This contradicts $`\eta\lt \eta_*`$.
+For example, $`g=1/2`$ suffices when $`N=7R/2`$ is an integer. The
+certificate then allows a positive moment error on a ring one eighth
+smaller than the gap-unconditioned sufficient size $`4R`$.
 
-At the endpoint $`N=4R`$, shift the momentum origin so the points are $`2\pi j/N`$. Decompose $`T=S+a\sin(2Rk)`$ with no sine at the Nyquist frequency in $`S`$. The sample squares bound the continuum mean of $`S^2`$. All the lower harmonics have their usual norms, and the sampled cosine at Nyquist has mean square $`1`$ instead of $`1/2`$. Thus the bound on $`\|S\|_\infty^2`$ is the same as the preceding bound on $`\|T\|_\infty^2`$. In addition every sample satisfies
+The discrete energy inequality gives
 
 ```math
-|u(k_j)-v(k_j)|^2\le \frac{2NJ\eta}{\Delta}\lt 1.
+\frac1N\sum_j |q(k_j)|\,|u(k_j)-v(k_j)|^2\le2J\eta .
 ```
 
-The principal relative phase at every node lies strictly between $`-\pi/3`$ and $`\pi/3`$. If the total winding difference is nonzero, a continuous relative phase lift on at least one grid interval, including the periodic wrap interval, must connect these near-zero phases with a nonzero integer offset of $`2\pi`$. It therefore passes both $`i`$ and $`-i`$ in that interval. Accordingly $`T`$ takes values at least $`\Delta^2`$ and at most $`-\Delta^2`$ there. The invisible sine has fixed sign inside the interval. Whichever sign its contribution has, at one of these points the visible part $`S`$ must have modulus at least $`\Delta^2`$. This again violates its uniform bound.
+Therefore each $`|u(k_j)-v(k_j)|^2\le 2N\eta/g`$ and
+$`N^{-1}\sum_j |T(k_j)|^2\le2J^4\eta`$ for the imaginary cross-product
+$`T=\mathrm{Im}(\bar q p)`$. Also the sum of the absolute Fourier
+coefficients of $`T`$ is at most $`J^2`$ by convolution. For $`N\ge4R+1`$,
+the uniform grid integrates $`T^2`$ exactly. Cauchy–Schwarz over the
+$`4R+1`$ coefficients bounds $`\|T\|_\infty\le J^2\sqrt{2(4R+1)\eta}`$.
+Different winding would force the relative phase to attain $`i`$, giving
+$`|T|\ge\Delta^2`$. Thus above $`4R`$ the sufficient bound is
+$`\eta\lt g^4/[2(4R+1)]`$.
 
-Finite noisy data can therefore certify winding information-theoretically at the sharp system size. Given phase moment errors below $`\eta_*/3`$, the true parent belongs to the gap- and strength-constrained confidence set of models within $`\eta_*/3`$ of the observed moments. All members have the same winding by the separation bound. This argument does not supply a polynomial-time search in that finite-ring confidence set. The separate continuum decoder is convex. The finite-size threshold refers to scalar chiral symbols, not arbitrary multiband chiral Hamiltonians.
+### Fourier coefficients that the ring cannot distinguish
+
+For $`2R\lt N\le4R`$, group the frequencies $`-2R,\ldots,2R`$ by their
+residue modulo $`N`$. Each class contains one frequency or a pair spaced
+by $`N`$. Split $`T=V+K`$ by putting the coefficient of a singleton into
+$`V`$, or the average of the two coefficients into each frequency of a
+pair. The remainder $`K`$ vanishes on the grid. Both polynomials are real
+because the split preserves conjugate symmetry. Write $`a_\ell`$ for the
+sum of the original coefficients in residue $`\ell`$. Parseval on the
+sampled grid and the triangle inequality off it yield
+
+```math
+\|V\|_\infty\le\sum_{\ell=0}^{N-1}|a_\ell|
+\le\sqrt{N\left(\frac1N\sum_j |T(k_j)|^2\right)}
+\le J^2\sqrt{2N\eta}.
+```
+
+The two coefficients of $`K`$ in each pair are opposites, and their sum
+of absolute values is at most that of the original pair. Factoring
+their difference of harmonics gives
+
+```math
+K(k)=\sin(Nk/2)\,S(k),
+\qquad
+S(k)=2i\sum_{r=-2R}^{2R-N} K_{r+N}\,e^{i(r+N/2)k}.
+```
+
+The function $`S`$ is real and has angular frequencies with absolute
+value at most $`(4R-N)/2`$. When $`N`$ is odd these are half-integers.
+Its sum of absolute coefficients is that of $`K`$ and is at most
+$`J^2`$. It follows directly that
+
+```math
+\|S'\|_\infty\le J^2(4R-N)/2.
+```
+
+### A winding change forces a sign reversal between samples
+
+The assumed precision gives $`2N\eta/g\lt1`$ since $`m^2\le g^4\le g`$.
+The principal argument of the relative phase $`\bar u v`$ at every node
+is therefore strictly between $`-\pi/3`$ and $`\pi/3`$. If the winding
+numbers differ, some grid interval, including the possible wrap
+interval, joins these near-zero angles by a continuous lift with a
+nonzero $`2\pi`$ increment relative to the two principal arguments.
+The relative phase passes both $`i`$ and $`-i`$ inside that interval,
+so $`T`$ takes values at least $`\Delta^2`$ and at most $`-\Delta^2`$.
+
+Put $`D=\Delta^2-\|V\|_\infty`$. The precision condition implies
+$`D\gt0`$. At these same two points the invisible part $`K`$ is at
+least $`D`$ and at most $`-D`$. Since $`\sin(Nk/2)`$ keeps one sign and
+has magnitude at most one on the interval, the values of $`S`$ must
+differ by at least $`2D`$. The derivative bound gives an upper bound
+of $`J^2(4R-N)\pi/N`$ on this difference. Thus different windings
+would require
+
+```math
+g^2\le\sqrt{2N\eta}+\frac{\pi(4R-N)}{2N},
+```
+
+which violates the certificate condition. At $`N=4R`$ the invisible
+part is just a Nyquist sine and the reduced envelope is constant.
+
+### Certification from noisy moments
+
+Use any $`\eta_{\rm sep}\gt0`$ at most the sufficient threshold in the
+appropriate size regime. If the componentwise complex error on the
+measured moments is strictly below $`\eta_{\rm sep}/2`$, all parents
+within that error budget have the same winding. The true parent
+belongs to that confidence set. Each moment is measured by the two
+bounded quadratures used on the infinite line. Separate preparations
+for each quadrature give
+$`O(R\,\eta_{\rm sep}^{-2}\log(R/\alpha))`$ sufficient shots at confidence
+$`1-\alpha`$. This argument certifies identifiability. Efficient
+search of the finite-ring confidence set remains open. The separate
+continuum decoder uses a convex fit. The size guarantee concerns
+scalar chiral symbols on a uniform ring.
+
+## Identical ring states at a fixed gap
+
+**A gap-to-strength ratio of $`1/7`$ permits an alias at $`N=3R`$.**
+Put $`w=e^{iRk}`$ and take
+
+```math
+p(k)=-2-3w^{-1}, \qquad q(k)=-1+3(w-w^{-1}).
+```
+
+Both have hopping range $`R`$, coefficient norm sum at most $`7`$,
+and modulus at least $`1`$ on the continuum circle. The $`p`$ loop
+has winding $`-R`$ and the $`q`$ loop has constant real part
+$`-1`$ and winding zero. On the $`3R`$ ring, $`w`$ is a cubic root of
+unity. There $`q=p/5`$ at $`w=1`$ and $`q=2p`$ at the other two roots.
+The occupied projectors and full finite Gaussian states agree.
+
+**Aliases near $`4R`$ with a prescribed gap scale.** For any integer
+$`r\ge1`$, use the [uniform alias above](#exact-identification-from-finite-samples)
+with base range $`r`$, $`n=4r-1`$, and $`\varepsilon=1/(400r)`$.
+The formula for $`\mathrm{Im}(\bar Q B)`$ makes $`B/Q`$ real
+on the grid. There $`|Q|\ge|1+z|\ge 2/n`$ and $`|B|\le3`$, so both
+$`1\pm\varepsilon B/Q`$ are positive.
+
+On the continuum circle write $`\xi=1+z`$. If $`|\xi|\ge4\varepsilon`$,
+then $`|Q\pm\varepsilon B|\ge|\xi|-3\varepsilon\ge\varepsilon`$.
+If $`|\xi|\lt4\varepsilon`$, use $`\mathrm{Re}\,\xi=|\xi|^2/2`$,
+$`|z^{2r-1}+1|\le(2r-1)|\xi|`$, and $`|B+1|\le4r|\xi|`$. The real
+part of $`Q\pm\varepsilon B`$ differs from $`\mp\varepsilon`$ by at
+most
+
+```math
+(2r+\tfrac12)|\xi|^2+4r\varepsilon|\xi|
+\le(48r+8)\varepsilon^2\lt\varepsilon/2.
+```
+
+Thus the modulus is at least $`\varepsilon/2`$, and the coefficient
+norm sum is at most $`6+3\varepsilon\lt7`$. The same gap argument
+holds for every smaller positive perturbation. It preserves the
+windings $`-r`$ and $`1-r`$ obtained from the local root splitting.
+
+Now replace $`z`$ by $`z^d`$ for any integer $`d\ge1`$. This keeps
+the modulus bound and coefficient norm sum, multiplies the windings
+by $`d`$ and repeats the base sample grid. We get an exact alias at
+
+```math
+R=rd,\qquad N=(4r-1)d,\qquad
+\Delta/J\ge \frac{1}{5600r}.
+```
+
+For this family the ratio $`N/R=4-1/r`$ approaches four as the promised
+gap ratio goes to zero. At each fixed $`r`$ the gap promise is uniform
+as the ring grows. The sufficient quadratic gap-dependent reduction in
+ring size and the linear scale of these examples leave the sharp
+dependence on the gap ratio open.
 
 ## Connections
 

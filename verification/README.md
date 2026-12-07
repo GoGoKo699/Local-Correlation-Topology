@@ -9,6 +9,19 @@ python verification/run_all.py
 
 The verifier recovers winding `0, +1, -1, +2` on flat symbols and `+1` on a dispersive chain. It rejects four invalid certificates. It also reproduces the exact-data finite-ring obstruction for `R=1,…,12` and the two-dimensional shorter-radius Chern obstruction for `R=1,…,8` numerically. The obstruction checks use floating-point roots, Fourier transforms, and plaquette phases to illustrate the analytical examples in the science files.
 
+## Gap-conditioned finite rings
+
+The uniform-grid diagnostics check the visible and invisible Fourier
+parts for odd and even system sizes, including the endpoint where the
+invisible part is a single sine. An example at $`N=7R/2`$ checks that
+two valid parents fit inside the positive separation tolerance with
+the certified winding. The obstruction diagnostics check the two
+different windings and phase agreement of the $`3R`$ alias at
+$`g=1/7`$ and a dilated near-threshold example. Sampling a dense
+momentum grid illustrates the gap bounds. The analytical
+[proof and examples](../science/finite-ring.md#a-robust-separation-on-the-uniform-ring)
+provide the continuum guarantees.
+
 ## Scalar decoder
 
 The input is the chiral phase moment map indexed by every integer from `-R` to `R`. The convention is the coefficient of $`e^{irk}`$ in the symbol $`u(k)=q(k)/|q(k)|`$. If starting from the occupied covariance, convert its off-diagonal entry as explained in the [scalar model](../science/finite-ring.md).
