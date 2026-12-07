@@ -214,7 +214,7 @@ The occupied projectors and full finite Gaussian states agree.
 **Aliases near $`4R`$ with a prescribed gap scale.** For any integer
 $`r\ge1`$, use the [uniform alias above](#exact-identification-from-finite-samples)
 with base range $`r`$, $`n=4r-1`$, and $`\varepsilon=1/(400r)`$.
-The formula for $`\operatorname{Im}(\bar Q B)`$ makes $`B/Q`$ real
+The formula for $`\mathrm{Im}(\bar Q B)`$ makes $`B/Q`$ real
 on the grid. There $`|Q|\ge|1+z|\ge 2/n`$ and $`|B|\le3`$, so both
 $`1\pm\varepsilon B/Q`$ are positive.
 
