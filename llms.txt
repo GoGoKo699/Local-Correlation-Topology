@@ -6,7 +6,7 @@
 
 - [Overview](README.md)
 - [Chern number and the hopping-range theorem](science/theory.md)
-- [Scalar winding, finite aliases and the sharp 4R threshold](science/finite-ring.md)
+- [Scalar winding, gap-conditioned uniform rings and exact aliases](science/finite-ring.md)
 - [Shot bounds and the gap-dependent local distinguishability lower bound](science/precision.md)
 - [Attribution and close prior work](references/RELATED_WORK.md)
 
@@ -19,6 +19,6 @@
 
 ## Scope that changes the result
 
-The state fills the negative bands of a finite-range quadratic parent. Fix the lattice orientation and orbital and cell conventions. The exact radius lower bound gives indistinguishability for an arbitrary observation on one allowed region per fresh copy. Joint outcomes from widely separated regions of the same copy can access longer-range correlations. The 4R statement applies to scalar chiral symbols with a continuum gap. The lower part of that exact threshold ranges over all positively gapped parents. The finite uniform ring stability result specifies a common gap-to-strength ratio.
+The state fills the negative bands of a finite-range quadratic parent. Fix the lattice orientation and orbital and cell conventions. The exact radius lower bound gives indistinguishability for an arbitrary observation on one allowed region per fresh copy. Joint outcomes from widely separated regions of the same copy can access longer-range correlations. The 4R statement applies to scalar chiral symbols with a continuum gap. The lower part of that exact threshold ranges over all positively gapped parents. A quantitative common gap-to-strength ratio can lower the sufficient uniform ring size below 4R and gives a positive noise margin there. Explicit aliases persist at a fixed gap ratio.
 
 The 2D continuum method is an analytical SDP construction with a rounding certificate. The verification suite exercises the scalar continuum solver and explicit finite-ring and Chern aliases. Local gap-dependent copy bounds in 2D are currently separated.

@@ -6,6 +6,7 @@ import numpy as np
 
 from aliases import chern_alias, ring_alias
 from decoder import certify_winding, fit_moments
+from finite_ring import check_finite_ring
 
 
 def flat_winding_example(radius, winding):
@@ -91,6 +92,12 @@ def main():
         f"Finite ring obstruction for radii 1–12: "
         f"largest phase discrepancy {max(result[2] for result in ring_results):.3g}"
     )
+    dilated = ring_alias(5, dilation=3)
+    print(
+        f"  dilated alias at radius={dilated[0]}, N={dilated[1]}, "
+        f"windings={dilated[3]}"
+    )
+    check_finite_ring()
     chern_results = [chern_alias(radius) for radius in range(1, 9)]
     print(
         f"Chern shorter-radius obstruction for radii 1–8: "

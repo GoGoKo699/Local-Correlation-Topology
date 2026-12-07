@@ -337,7 +337,7 @@ The [Asbóth–Oroszlány–Pályi bridge](README.md) translates the single educ
 
 **Prerequisites.** M04, M08, M25–M26.
 
-**Conceptual connection.** This obstruction concerns system size and survives access to the entire ring. Particular gap promises can exclude some near-crossing examples.
+**Conceptual connection.** This obstruction concerns system size and survives access to the entire ring. Rescale the explicit three-momenta-per-range example to a common gap and hopping bound. Its two phases agree at the physical momenta despite different continuum windings.
 
 **Sources.** [Finite-ring theory](../science/finite-ring.md) · [verification](../verification/README.md).
 
@@ -345,11 +345,11 @@ The [Asbóth–Oroszlány–Pályi bridge](README.md) translates the single educ
 
 **Central question.** What does a small error in the discrete moments let us conclude?
 
-**Understanding target.** Understand how the discrete energy inequality controls pairwise symbol disagreement. Above the cutoff, use the degree bound and Parseval to control the full cross-product. At the cutoff, distinguish the visible interpolation modes from the Nyquist sine.
+**Understanding target.** Understand how the discrete energy inequality controls pairwise symbol disagreement. When the grid resolves the full cross-product, use the degree bound and Parseval. On smaller uniform grids, separate coefficients paired modulo the sample count. Show how a winding change forces the hidden envelope to vary within one cell, then compare its derivative bound with the amplitude demanded by the gap.
 
 **Prerequisites.** M15, M25–M27.
 
-**Conceptual connection.** A finite-ring feasibility guarantee controls ambiguity among compatible parents. Its precision scale and implementation differ from the continuum SDP.
+**Conceptual connection.** A finite-ring feasibility guarantee controls ambiguity among compatible parents. The size, gap, and measurement precision jointly set its range of validity.
 
 **Sources.** [Finite-ring theory](../science/finite-ring.md).
 

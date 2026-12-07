@@ -8,9 +8,9 @@ Consider an unknown gapped, translation-invariant free-fermion Hamiltonian with 
 | --- | --- |
 | How far apart must the measured modes be? | Separation through the hopping range suffices. At a shorter radius, gapped models with different topology can give identical outcomes for every measurement within one allowed region. |
 | How accurately must their correlations be measured? | For a fixed band count, the two-dimensional certificate tolerates errors below a constant times $`(\Delta/J)^3/R^2`$. A range-one example requires at least order $`(J/\Delta)^2`$ preparations at fixed confidence. |
-| Can finite chains hide bulk winding? | For a scalar chiral chain, exact moments on $`4R`$ distinct momenta determine winding. With fewer momenta, parents of different winding can produce the same entire finite Gaussian state. |
+| Can finite chains hide bulk winding? | For a scalar chiral chain, exact moments on $`4R`$ distinct momenta determine winding. A specified gap can lower that sufficient size on a uniform ring. Explicit fixed-gap parents already hide winding on a $`3R`$ ring. |
 
-Here $`\Delta`$ is a lower bound on the single-particle half-gap and $`J`$ bounds the sum of the hopping matrix norms. The exact spatial converse applies even at a fixed positive gap-to-strength ratio. The small-ring converse allows that ratio to approach zero. On a uniform ring the positive-gap promise gives a quantitative tolerance even at $`4R`$.
+Here $`\Delta`$ is a lower bound on the single-particle half-gap and $`J`$ bounds the sum of the hopping matrix norms. The exact spatial converse applies even at a fixed positive gap-to-strength ratio. On a uniform ring with $`2R<N\le4R`$, put $`g=\Delta/J`$. The [finite-ring certificate](science/finite-ring.md#a-robust-separation-on-the-uniform-ring) tolerates a positive moment error when $`g^2>\pi(4R-N)/(2N)`$. The [fixed-gap aliases](science/finite-ring.md#identical-ring-states-at-a-fixed-gap) show where access to the full finite Gaussian state is insufficient.
 
 ## Certify topology from short correlations
 
@@ -25,7 +25,7 @@ The energy comparison pairs the Hamiltonian with the covariance. Hopping terms b
 | Topic | Source |
 | --- | --- |
 | Convex reconstruction, exact locality converse, and finite-device error | [Chern number from short correlations](science/theory.md) |
-| Ground-state phases, exact ring threshold, and noisy moments | [Scalar chiral winding](science/finite-ring.md) |
+| Ground-state phases, gap-conditioned ring size, and noisy moments | [Scalar chiral winding](science/finite-ring.md) |
 | Measurement costs and indistinguishability near a phase transition | [Measurement precision](science/precision.md) |
 | Prior static markers, Hamiltonian learning, and Gaussian readout | [Related work](references/RELATED_WORK.md) |
 
